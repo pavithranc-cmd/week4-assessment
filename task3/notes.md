@@ -22,6 +22,16 @@ The weight matrices here are random, so the pattern means nothing. In a trained 
 
 Attention alone does not know the order of the tokens. Adding a different pattern of sine and cosine values to each position gives it that information. In the plot, low dimensions change quickly and high dimensions change slowly, so every position gets its own pattern.
 
+## BERT and GPT-2 examples
+
+| Model | Input | Output |
+|---|---|---|
+| BERT fill-mask | The customer asked for a [MASK] because the **bill was wrong**. | check (0.134), bill (0.046), change (0.044) |
+| BERT fill-mask | The customer asked for a [MASK] because the **soup was cold**. | coffee (0.090), drink (0.079), cup (0.075) |
+| GPT-2 text generation | The customer asked for a refund because | he had been charged $100 for a service that was not available to him. … |
+
+The two BERT sentences are the same up to the gap. The guesses differ because BERT also reads the words *after* it. GPT-2 only continues from the words before.
+
 ## Encoder-only, decoder-only and RNNs (6 lines)
 
 1. An **encoder-only** model such as BERT reads the whole text at once, so each token sees the words on its left and on its right.

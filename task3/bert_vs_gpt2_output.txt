@@ -1,0 +1,12 @@
+BERT fill-mask (encoder: sees the words on both sides of the gap)
+  The customer asked for a [MASK] because the bill was wrong.
+    check         0.134
+    bill          0.046
+    change        0.044
+  The customer asked for a [MASK] because the soup was cold.
+    coffee        0.090
+    drink         0.079
+    cup           0.075
+
+GPT-2 text-generation (decoder: sees only the words before, adds one token at a time)
+  The customer asked for a refund because he had been charged $100 for a service that was not available to him.  The customer said he was told by
