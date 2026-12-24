@@ -1,0 +1,7 @@
+BN-12345     expected True   got False  WRONG
+BN-1234      expected False  got False  ok
+BN-123456    expected False  got False  ok
+XBN-12345    expected False  got False  ok
+bn-12345     expected False  got False  ok
+BN-12a45     expected False  got False  ok
+5/6 passed

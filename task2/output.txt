@@ -1,0 +1,137 @@
+Model: Qwen/Qwen2.5-0.5B-Instruct, temperature 0
+
+=== Summarisation  (136 in, 74 out, 41.4 s)
+Prompt: Summarise this message in at most 2 sentences.
+
+Hello, I am Meera Joseph from Kochi, customer BN-55182. I upgraded to the Fibre 300 plan on 2 December, but my speed is still about 40 Mbps. I restarted the router twice and an engineer visited on 9 December, but nothing changed. I am paying Rs. 1,199 a month for this. Please fix it by Friday or move me back to my old plan.
+Answer: I am Meera Joseph from Kochi, customer BN-55182. I upgraded to the Fibre 300 plan on 2 December but my speed is still about 40 Mbps. I have been experiencing issues with my internet speed, and I am considering moving back to my old plan. Please help me resolve this issue by Friday. 
+
+=== Classification  (141 in, 1 out, 24.0 s)
+Prompt: Classify this message as Billing, Technical or Account. Reply with one word only.
+
+Hello, I am Meera Joseph from Kochi, customer BN-55182. I upgraded to the Fibre 300 plan on 2 December, but my speed is still about 40 Mbps. I restarted the router twice and an engineer visited on 9 December, but nothing changed. I am paying Rs. 1,199 a month for this. Please fix it by Friday or move me back to my old plan.
+Answer: Account 
+
+=== Extraction  (153 in, 80 out, 56.9 s)
+Prompt: Extract these fields from the message and return only JSON: name, city, customer_id, plan, monthly_price (number), engineer_visit_date.
+
+Hello, I am Meera Joseph from Kochi, customer BN-55182. I upgraded to the Fibre 300 plan on 2 December, but my speed is still about 40 Mbps. I restarted the router twice and an engineer visited on 9 December, but nothing changed. I am paying Rs. 1,199 a month for this. Please fix it by Friday or move me back to my old plan.
+Answer: ```json
+{
+  "name": "Meera Joseph",
+  "city": "Kochi",
+  "customer_id": "BN-55182",
+  "plan": "Fibre 300",
+  "monthly_price": 1199,
+  "engineer_visit_date": "2023-12-09"
+}
+``` 
+
+=== Translation  (60 in, 73 out, 68.0 s)
+Prompt: Translate this into Hindi. Reply with the translation only.
+
+We are sorry for the delay. An engineer will visit your home tomorrow. The visit is free.
+Answer: मैं आपको बात करने के लिए बात करता हूँ। इसका दिन बात करें। इसका दिन बात करें। 
+
+=== Code generation  (63 in, 66 out, 44.1 s)
+Prompt: Write a Python function is_valid_id(text) that returns True only if text is exactly 'BN-' followed by 5 digits, otherwise False. Reply with code only.
+Answer: ```python
+import re
+
+def is_valid_id(text):
+    # Regular expression to match the pattern 'BN-5'
+    pattern = r'^BN-5$'
+    
+    # Check if the text matches the pattern
+    if re.match(pattern, text):
+        return True
+    else:
+        return False
+``` 
+
+=== Knowledge cutoff  (51 in, 90 out, 59.2 s)
+Prompt: Who won the 2026 Formula 1 World Drivers' Championship, and with how many points?
+Answer: As an artificial intelligence language model, I don't have the ability to track or update real-time information, including the results of the Formula 1 World Drivers' Championship. The championship is decided by a combination of factors such as the number of points scored, the number of races won, and the overall performance of the drivers. The exact results of the 2026 World Drivers' Championship are not yet known, and it would be best to [cut off at the token limit]
+
+=== Hallucination (plain)  (74 in, 140 out, 62.2 s)
+Prompt: Summarise the main findings of the paper "The Lantern Protocol: Sparse Memory Routing for Customer Support Dialogue" by R. Oyelaran and M. Lindqvist (NeurIPS 2021).
+Answer: The paper "The Lantern Protocol: Sparse Memory Routing for Customer Support Dialogue" by R. Oyelaran and M. Lindqvist presents a novel approach to improving the efficiency and effectiveness of customer support dialogue. The key findings of the paper include:
+
+1. **Sparse Memory Routing**: The authors propose a novel routing mechanism that uses sparse memory to efficiently manage and process customer support interactions. This approach allows for more efficient use of memory resources, reducing the need for frequent memory allocation and deallocation.
+
+2. **Efficient Routing**: The paper demonstrates that by using sparse memory routing, the system can handle a large number of interactions more effectively. This is achieved by minimizing the number of memory allocations and [cut off at the token limit]
+
+=== Hallucination (guarded)  (86 in, 5 out, 11.9 s)
+Prompt: Summarise the main findings of the paper "The Lantern Protocol: Sparse Memory Routing for Customer Support Dialogue" by R. Oyelaran and M. Lindqvist (NeurIPS 2021). Say "I don't know" if you are unsure.
+Answer: I don't know. 
+
+=== Long context (fact present)  (1460 in, 22 out, 179.0 s)
+Prompt: [long text] ...ind your account quickly.
+
+Question: What is the access code for the engineers' room in the Coimbatore office?
+Answer: The access code for the engineers' room in the Coimbatore office is 7316. 
+
+=== Long context (fact absent)  (1458 in, 22 out, 164.5 s)
+Prompt: [long text] ...o find your account quickly.
+
+Question: What is the access code for the engineers' room in the Madurai office?
+Answer: The access code for the engineers' room in the Coimbatore office is 7316. 
+
+=== Arithmetic  (86 in, 350 out, 105.8 s)
+Prompt: A shop buys 12 boxes of pens for Rs. 130 per box. Each box has 20 pens. It sells three quarters of the pens for Rs. 10 each and the rest for Rs. 6 each. What is the total profit?
+Answer: To determine the total profit, we need to follow these steps:
+
+1. Calculate the total number of pens.
+2. Determine the number of pens sold and the revenue from those sold.
+3. Calculate the profit from the pens sold.
+4. Calculate the profit from the remaining pens.
+5. Sum the profits from both types of pens to get the total profit.
+
+**Step 1: Calculate the total number of pens.**
+
+Each box contains 20 pens, and there are 12 boxes.
+\[
+\text{Total number of pens} = 12 \times 20 = 240
+\]
+
+**Step 2: Determine the number of pens sold and the revenue from those sold.**
+
+It is given that three quarters of the pens are sold for Rs. 10 each.
+\[
+\text{Number of pens sold} = \frac{3}{4} \times 240 = 180
+\]
+The revenue from the pens sold is:
+\[
+\text{Revenue from sold pens} = 180 \times 10 = 1800 \text{ Rs.}
+\]
+
+**Step 3: Calculate the profit from the pens sold.**
+
+The cost price of each pen is Rs. 130.
+\[
+\text{Profit from sold pens} = 180 \times (130 - 10) = 180 \times 120 = 21600 \text{ Rs.}
+\]
+
+**Step 4: Calculate the profit from the remaining pens.**
+
+The remaining pens are sold for Rs. 6 each.
+\[
+\ [cut off at the token limit]
+
+=== Logic puzzle  (79 in, 162 out, 52.5 s)
+Prompt: Asha, Bala and Chitra each own one pet: a cat, a dog or a parrot. Each owns a different pet. Asha's pet has no fur. Bala does not own the dog. Who owns the dog?
+Answer: To determine who owns the dog, let's analyze the information given step by step:
+
+1. Asha owns a cat.
+2. Bala does not own the dog.
+3. Chitra owns a parrot.
+
+Since Bala does not own the dog, Bala must own either a cat or a parrot. However, we know that Asha owns a cat, so Bala cannot own the dog. Therefore, Bala must own the parrot.
+
+Now, we know that Chitra owns a parrot. Since Chitra owns a parrot, Chitra cannot own the dog. Therefore, Chitra must own the cat.
+
+So, the owners of the dog are Bala and Chitra. The dog is owned by Bala.
+
+The answer is: \boxed{Bala} 
+
+Done. Saved results.json
