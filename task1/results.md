@@ -60,7 +60,7 @@ The largest model costs 80 times as much as the smallest for the same traffic. T
 | Manual (the page × 30) | 13,770 | **too long** | fits |
 | Book (the page × 400) | 183,600 | **too long** | **too long** |
 
-All five texts fit easily, so I added two long ones to show where each limit is reached.
+All five texts fit easily, so two long ones were added to show where each limit is reached.
 
 ## 5. Recommendation
 

@@ -40,8 +40,12 @@ The scripts read the models from the local Hugging Face cache. For a first downl
 - **JSON mode is built locally.** `common/llm.py` skips any token that would break JSON syntax. Like the API feature, it guarantees valid JSON but not the right fields, so Pydantic still checks the result.
 - **Failed attempts are kept** in `task4/prompts/first_draft` and `task4/results/first_draft`.
 
+## Use of AI
+
+The code, test data and write-ups were produced with help from Claude (Anthropic). The measured results come from running the scripts on this laptop.
+
 ## Limits
 
 - The test sets are small (15 tickets, 5 resumes, 5 word problems), so one answer changes a score by 7 to 20 points.
-- I wrote the tickets, the expected answers and the prompts myself, so the scores show progress on this set, not accuracy on real customers.
-- The 1-5 ratings in Task 2 are a personal judgement.
+- The tickets, expected answers and prompts were written for this assessment with help from Claude, so the scores show progress on this set, not accuracy on real customers.
+- The 1-5 ratings in Task 2 were suggested by Claude and are a judgement, not a measurement.

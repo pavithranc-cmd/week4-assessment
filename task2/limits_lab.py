@@ -1,7 +1,7 @@
 """Task 2: what can the model do, and where does it fail?
 
 Every prompt runs once at temperature 0. Answers are saved to results.json; the
-ratings (1-5) are a human judgement and are written in results.md.
+ratings (1-5) were suggested by Claude and are written in results.md.
 """
 import json
 import sys

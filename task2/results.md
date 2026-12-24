@@ -1,9 +1,11 @@
 # Task 2: Capabilities and Limitations Lab
 
 **Model:** Qwen2.5-0.5B-Instruct, run locally at temperature 0. It is a very small model, so these results show the *types* of failure, not how a large model would score.
-Full prompts and answers are in `output.txt` and `results.json`. The sample message is a complaint I wrote: Meera Joseph has slow internet after an upgrade.
+Full prompts and answers are in `output.txt` and `results.json`. The sample message was written for this assessment with help from Claude: a customer, Meera Joseph, has slow internet after an upgrade.
 
 ## Results
+
+The ratings were suggested by Claude after reading each answer.
 
 | Test | Prompt | Result | Rating (1-5) |
 |---|---|---|---|
@@ -23,11 +25,13 @@ Full prompts and answers are in `output.txt` and `results.json`. The sample mess
 ## What the tests show
 
 - **Cutoff.** Kimi Antonelli won the 2026 title with 442 points ([formula1.com](https://www.formula1.com/en/results/2026/drivers)). The model did not invent a winner, but it does not realise that the season is over.
-- **Hallucination.** One extra sentence changed a confident invention into "I don't know". This is one test. In my Day 1 lab a similar sentence did not stop the same model, so the instruction helps but is not reliable.
+- **Hallucination.** One extra sentence changed a confident invention into "I don't know". This is one test. In the Day 1 lab a similar sentence did not stop the same model, so the instruction helps but is not reliable.
 - **Context.** Finding a fact in a long text worked. Noticing that a fact is *missing* did not. A user in a hurry could take 7316 as the Madurai code. The text is only 1,460 tokens long and repeats one page three times, so this does not test the model's full window.
 - **Reasoning.** Both answers look like careful working, yet they contain false statements. A step-by-step layout is not proof that the answer is right.
 
-## Answers checked by hand
+## Correct answers, step by step
+
+Worked out with help from Claude, without using the tested model.
 
 **Arithmetic.** 12 boxes for Rs. 130 each, 20 pens per box, three quarters sold for Rs. 10 and the rest for Rs. 6.
 - Pens: 12 × 20 = 240. Cost: 12 × 130 = Rs. 1,560.

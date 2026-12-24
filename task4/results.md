@@ -22,12 +22,12 @@ The golden set has 5 Billing, 5 Technical and 5 Account tickets: 4 High, 6 Mediu
 
 - **Structure made the answers usable.** v1 often gave two different priorities for one ticket. v2 always returned one line of JSON with one category and one priority.
 - **Examples fixed the category** (8 to 14 of 15) but not the priority, so the total stayed the same.
-- **The examples also taught a wrong shortcut.** My only Account example has Low priority, and v3 then marked all five Account tickets Low, even the hijacked profile (ticket 11). Three examples cannot cover nine combinations.
-- **I would not use this for priority.** A larger model, or clear rules in code for words such as "cannot work" or "not me", would be safer. The category from v3 is usable with a human check.
+- **The examples also taught a wrong shortcut.** The only Account example has Low priority, and v3 then marked all five Account tickets Low, even the hijacked profile (ticket 11). Three examples cannot cover nine combinations.
+- **This should not be used for priority.** A larger model, or clear rules in code for words such as "cannot work" or "not me", would be safer. The category from v3 is usable with a human check.
 
-**What went wrong first.** In my first draft, the output format said `"category": "Billing|Technical|Account"`. The model copied that text into its answer, so v2 scored 0/15 (v3 scored 6/15). My first scoring script also took the first word as the answer, which hid the problem. I made the scoring strict and changed the format line to `"<one category>"` in v2 and v3. The golden answers were not changed. The first draft is kept in `prompts/first_draft` and `results/first_draft`.
+**What went wrong first.** In the first draft, the output format said `"category": "Billing|Technical|Account"`. The model copied that text into its answer, so v2 scored 0/15 (v3 scored 6/15). The first scoring script also took the first word as the answer, which hid the problem. The scoring was then made strict and the format line was changed to `"<one category>"` in v2 and v3. The golden answers were not changed. The first draft is kept in `prompts/first_draft` and `results/first_draft`.
 
-I stopped after this fix. More changes based on these 15 tickets would fit the prompt to the test set.
+The prompts were not changed again after this fix. More changes based on these 15 tickets would fit the prompt to the test set.
 
 ## 2. Chain-of-thought
 
@@ -57,7 +57,7 @@ Prompt: "Write a one-sentence slogan for a bakery run by robots." 5 runs per set
 
 - **Temperature** changes how often unlikely words are picked. 0 always gives the same text, 0.7 gave variety that still made sense, and 1.2 produced invented words and a stray Chinese phrase.
 - **Top-p** limits which words can be picked at all. At 0.3 only the most likely words remain, so the slogans are safe and similar. At 0.95 they vary more, and one is nonsense.
-- **What I would use:** temperature 0 for classification and extraction, and about 0.7 for creative text.
+- **Suggested settings:** temperature 0 for classification and extraction, and about 0.7 for creative text.
 
 ## 4. Structured extraction
 
@@ -83,7 +83,7 @@ Each case has a goal that a program checks. **0 of 3 bad prompts reached the goa
 | "Write something about refunds." | No facts, audience or length | A general essay about online shopping | The customer's question + our policy text + "Answer … in one or two polite sentences." | Gives the 5 working days and the original card, but in 5 sentences. **Fail on length only** |
 | "Fix this: …" (call note) | Does not say what "fix" means | One paragraph; says that the customer sent the router and was "very angry" | A form that says what belongs on each line | `Problem: router BN-20417 / Action: new one / Next step: arrives thursday`. Right layout, no mood. **Fail: Tuesday is missing** |
 
-What I learned from the failed rounds:
+Lessons from the failed rounds:
 
 - **Round 1** listed facts and rules in one long instruction. The model ignored the facts.
 - **Round 2** asked it to rephrase two facts, and it refused ("I'm unable to assist with that"). With a worked example, it repeated the example instead of doing the new note.

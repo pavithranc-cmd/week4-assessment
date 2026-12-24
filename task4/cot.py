@@ -10,7 +10,7 @@ sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
 
 from llm import ask_batch
 
-PROBLEMS = [  # answers worked out by hand
+PROBLEMS = [  # correct answers, with the working
     ("A taxi charges Rs. 50 plus Rs. 12 per km. What does an 18 km trip cost?", 266),                   # 50 + 216
     ("A box has 6 rows of 8 chocolates. 15 are eaten. How many are left?", 33),                         # 48 - 15
     ("A train leaves at 9:40 and arrives at 12:15. How many minutes does the trip take?", 155),         # 2 h 35 min
