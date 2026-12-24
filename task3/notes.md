@@ -12,7 +12,7 @@
 
 - **Q** (query) is what a token is looking for, **K** (key) is what each token offers, and **V** (value) is the content that gets passed on.
 - `Q @ K.T` gives one score for every pair of tokens. For 4 tokens that is a 4×4 matrix.
-- Dividing by √d keeps the scores small. Without it, softmax would put almost all the weight on one token and learning would slow down.
+- Dividing by √d keeps the scores small. Without it, large scores can push almost all the weight onto one token, which slows down learning.
 - Softmax turns each row into shares that add up to 1.0. The code checks this for every row.
 - With 2 heads, the 8 dimensions are split into 2 × 4. Each head has its own attention matrix, the two outputs are joined, and `W_o` mixes them.
 
