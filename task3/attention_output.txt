@@ -1,0 +1,33 @@
+SINGLE HEAD
+Attention weights (4x4), one row per token:
+                    my      router       keeps  restarting         sum
+my               0.978       0.015       0.007       0.000       1.000
+router           0.976       0.016       0.007       0.001       1.000
+keeps            0.011       0.504       0.402       0.083       1.000
+restarting       0.656       0.004       0.337       0.002       1.000
+Check: each row sums to 1.0 -> OK
+Output, shape (4, 8):
+[[ 1.47  -3.669  3.577 -0.7    1.867  3.371  3.871  2.944]
+ [ 1.467 -3.656  3.57  -0.702  1.861  3.365  3.861  2.94 ]
+ [ 0.582  0.115  1.736 -1.336  0.506  1.246  0.899  1.864]
+ [ 0.924 -3.137  3.255 -1.207  2.363  2.392  3.012  3.044]]
+
+TWO HEADS (8 dimensions split into 2 x 4)
+Head 1 weights:
+                    my      router       keeps  restarting         sum
+my               0.035       0.559       0.088       0.317       1.000
+router           0.079       0.478       0.019       0.424       1.000
+keeps            0.094       0.167       0.611       0.128       1.000
+restarting       0.319       0.015       0.546       0.121       1.000
+Head 2 weights:
+                    my      router       keeps  restarting         sum
+my               1.000       0.000       0.000       0.000       1.000
+router           0.996       0.001       0.004       0.000       1.000
+keeps            0.006       0.764       0.152       0.078       1.000
+restarting       0.803       0.014       0.183       0.001       1.000
+Check: each row sums to 1.0 in both heads -> OK
+After concatenation and output projection, shape (4, 8) (same as the input):
+[[-1.149  8.515  8.221 -0.433 -8.704 -6.971  0.468  1.691]
+ [-1.571  8.533  8.07  -0.62  -8.723 -6.765  0.743  1.649]
+ [-6.676  2.017  0.78  -0.326  2.252 -2.161 -1.152  4.382]
+ [-4.773  3.279  6.597 -1.766  0.777 -7.229  2.568  5.303]]
