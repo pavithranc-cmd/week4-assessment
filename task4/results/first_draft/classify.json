@@ -1,0 +1,278 @@
+{
+ "v1": [
+  {
+   "id": 1,
+   "answer": "**Priority:** Low\n\n**Support Ticket Type:** Technical\n\n**Support Ticket Class:** Billing",
+   "category": "Technical",
+   "priority": "Low"
+  },
+  {
+   "id": 2,
+   "answer": "**Priority:** Low\n\n**Support Ticket Classification:** Technical\n\n**Support Ticket Priority:** Low",
+   "category": "Technical",
+   "priority": "Low"
+  },
+  {
+   "id": 3,
+   "answer": "**Priority:** Low\n\n**Support Ticket Classification:** Technical\n\n**Support Ticket Priority:** Low",
+   "category": "Technical",
+   "priority": "Low"
+  },
+  {
+   "id": 4,
+   "answer": "**Priority:** Low\n\n**Support Ticket Classification:** Billing\n\n**Support Ticket Priority:** Low",
+   "category": "Billing",
+   "priority": "Low"
+  },
+  {
+   "id": 5,
+   "answer": "**Priority:** Medium\n\n**Classified as:** Technical\n\n**Support Type:** Billing",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 6,
+   "answer": "**Priority:** Low\n\n**Support Ticket Type:** Technical\n\n**Support Priority:** Medium",
+   "category": "Technical",
+   "priority": "Low"
+  },
+  {
+   "id": 7,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Support Ticket Priority:** Medium",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 8,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Priority:** Low",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 9,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Priority:** Low",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 10,
+   "answer": "**Priority:** Low\n\n**Support Ticket Type:** Technical\n\n**Priority:** Medium",
+   "category": "Technical",
+   "priority": "Low"
+  },
+  {
+   "id": 11,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Priority:** Low",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 12,
+   "answer": "**Priority:** Low\n\n**Support Ticket Type:** Technical\n\n**Priority:** Medium",
+   "category": "Technical",
+   "priority": "Low"
+  },
+  {
+   "id": 13,
+   "answer": "**Priority:** Low\n\n**Support Ticket Classification:** Technical\n\n**Priority:** Medium",
+   "category": "Technical",
+   "priority": "Low"
+  },
+  {
+   "id": 14,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Type:** Technical\n\n**Priority:** Low",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 15,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Support Ticket Priority:** Medium",
+   "category": "Technical",
+   "priority": "Medium"
+  }
+ ],
+ "v2": [
+  {
+   "id": 1,
+   "answer": "{\"category\": \"Billing|Technical|Account\", \"priority\": \"High\"}",
+   "category": "Billing",
+   "priority": "High"
+  },
+  {
+   "id": 2,
+   "answer": "{\"category\": \"Billing|Technical\", \"priority\": \"High\"}",
+   "category": "Billing",
+   "priority": "High"
+  },
+  {
+   "id": 3,
+   "answer": "{\"category\": \"Billing|Technical|Account\", \"priority\": \"High\"}",
+   "category": "Billing",
+   "priority": "High"
+  },
+  {
+   "id": 4,
+   "answer": "{\"category\": \"Billing|Technical\", \"priority\": \"High\"}",
+   "category": "Billing",
+   "priority": "High"
+  },
+  {
+   "id": 5,
+   "answer": "{\"category\": \"Billing|Technical\", \"priority\": \"Medium\"}",
+   "category": "Billing",
+   "priority": "Medium"
+  },
+  {
+   "id": 6,
+   "answer": "{\"category\": \"Technical|Account\", \"priority\": \"High\"}",
+   "category": "Technical",
+   "priority": "High"
+  },
+  {
+   "id": 7,
+   "answer": "{\"category\": \"Technical|Account\", \"priority\": \"Medium\"}",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 8,
+   "answer": "{\"category\": \"Technical|Account\", \"priority\": \"High\"}",
+   "category": "Technical",
+   "priority": "High"
+  },
+  {
+   "id": 9,
+   "answer": "{\"category\": \"Technical|Account\", \"priority\": \"Medium\"}",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 10,
+   "answer": "{\"category\": \"Technical|Account\", \"priority\": \"High\"}",
+   "category": "Technical",
+   "priority": "High"
+  },
+  {
+   "id": 11,
+   "answer": "{\"category\": \"Account|Technical\", \"priority\": \"High\"}",
+   "category": "Account",
+   "priority": "High"
+  },
+  {
+   "id": 12,
+   "answer": "{\"category\": \"Billing|Technical|Account\", \"priority\": \"Medium\"}",
+   "category": "Billing",
+   "priority": "Medium"
+  },
+  {
+   "id": 13,
+   "answer": "{\"category\": \"Technical|Account\", \"priority\": \"High\"}",
+   "category": "Technical",
+   "priority": "High"
+  },
+  {
+   "id": 14,
+   "answer": "{\"category\": \"Billing|Technical|Account\", \"priority\": \"High\"}",
+   "category": "Billing",
+   "priority": "High"
+  },
+  {
+   "id": 15,
+   "answer": "{\"category\": \"Technical|Account\", \"priority\": \"High\"}",
+   "category": "Technical",
+   "priority": "High"
+  }
+ ],
+ "v3": [
+  {
+   "id": 1,
+   "answer": "{\"category\": \"Billing\", \"priority\": \"High\"}",
+   "category": "Billing",
+   "priority": "High"
+  },
+  {
+   "id": 2,
+   "answer": "{\"category\": \"Billing\", \"priority\": \"High\"}",
+   "category": "Billing",
+   "priority": "High"
+  },
+  {
+   "id": 3,
+   "answer": "{\"category\": \"Account\", \"priority\": \"High\"}",
+   "category": "Account",
+   "priority": "High"
+  },
+  {
+   "id": 4,
+   "answer": "{\"category\": \"Billing\", \"priority\": \"High\"}",
+   "category": "Billing",
+   "priority": "High"
+  },
+  {
+   "id": 5,
+   "answer": "{\"category\": \"Billing\", \"priority\": \"Medium\"}",
+   "category": "Billing",
+   "priority": "Medium"
+  },
+  {
+   "id": 6,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}",
+   "category": "Technical",
+   "priority": "High"
+  },
+  {
+   "id": 7,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 8,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 9,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}",
+   "category": "Technical",
+   "priority": "Medium"
+  },
+  {
+   "id": 10,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}",
+   "category": "Technical",
+   "priority": "High"
+  },
+  {
+   "id": 11,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}",
+   "category": "Account",
+   "priority": "Low"
+  },
+  {
+   "id": 12,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}",
+   "category": "Account",
+   "priority": "Low"
+  },
+  {
+   "id": 13,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}",
+   "category": "Account",
+   "priority": "Low"
+  },
+  {
+   "id": 14,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}",
+   "category": "Account",
+   "priority": "Low"
+  },
+  {
+   "id": 15,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}",
+   "category": "Account",
+   "priority": "Low"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "without": [
+  {
+   "problem": "A taxi charges Rs. 50 plus Rs. 12 per km. What does an 18 km trip cost?",
+   "gold": 266,
+   "got": 180.0,
+   "tokens": 6,
+   "answer": "Rs. 180"
+  },
+  {
+   "problem": "A box has 6 rows of 8 chocolates. 15 are eaten. How many are left?",
+   "gold": 33,
+   "got": 54.0,
+   "tokens": 2,
+   "answer": "54"
+  },
+  {
+   "problem": "A train leaves at 9:40 and arrives at 12:15. How many minutes does the trip take?",
+   "gold": 155,
+   "got": 25.0,
+   "tokens": 8,
+   "answer": "The trip takes 25 minutes."
+  },
+  {
+   "problem": "Ravi has 3 times as many stamps as Tina. Together they have 64. How many does Ravi have?",
+   "gold": 48,
+   "got": 128.0,
+   "tokens": 3,
+   "answer": "128"
+  },
+  {
+   "problem": "A shirt costs Rs. 800. The price is cut by 25%, then Rs. 50 is added for delivery. What is the final price in rupees?",
+   "gold": 650,
+   "got": 600.0,
+   "tokens": 3,
+   "answer": "600"
+  }
+ ],
+ "with": [
+  {
+   "problem": "A taxi charges Rs. 50 plus Rs. 12 per km. What does an 18 km trip cost?",
+   "gold": 266,
+   "got": 216.0,
+   "tokens": 170,
+   "answer": "To calculate the cost of an 18 km trip for a taxi that charges Rs. 50 plus Rs. 12 per km, follow these steps:\n\n1. **Determine the cost per km:** The cost per km is Rs. 12.\n2. **Calculate the total cost for 18 km:** Multiply the cost per km by the number of km traveled.\n   \\[\n   \\text{Total cost} = \\text{Cost per km} \\times \\text{Number of km}\n   \\]\n   \\[\n   \\text{Total cost} = 12 \\times 18 = 216 \\text{ Rs.}\n   \\]\n\nTherefore, the cost of an 18 km trip is Rs. 216.\n\nAnswer: Rs. 216"
+  },
+  {
+   "problem": "A box has 6 rows of 8 chocolates. 15 are eaten. How many are left?",
+   "gold": 33,
+   "got": 33.0,
+   "tokens": 172,
+   "answer": "To determine how many chocolates are left in the box after 15 have been eaten, we can follow these steps:\n\n1. Calculate the total number of chocolates in the box initially.\n2. Subtract the number of chocolates eaten from the total number of chocolates.\n\nLet's start with the first step:\n\n1. Calculate the total number of chocolates in the box initially:\n   - The box has 6 rows of 8 chocolates each.\n   - Therefore, the total number of chocolates is \\(6 \\times 8 = 48\\).\n\n2. Subtract the number of chocolates eaten from the total number of chocolates:\n   - 15 chocolates were eaten.\n   - So, the number of chocolates left is \\(48 - 15 = 33\\).\n\nNow, let's write the final answer as requested:\n\nAnswer: 33"
+  },
+  {
+   "problem": "A train leaves at 9:40 and arrives at 12:15. How many minutes does the trip take?",
+   "gold": 155,
+   "got": 20.0,
+   "tokens": 269,
+   "answer": "To determine the duration of the train trip, we need to calculate the difference between the arrival time and the departure time. Here are the steps:\n\n1. Identify the departure time: 9:40\n2. Identify the arrival time: 12:15\n3. Calculate the difference in minutes between the two times.\n\nFirst, let's break down the hours:\n- From 9:40 to 10:00 is 20 minutes.\n- From 10:00 to 12:00 is 2 hours.\n\nNext, let's break down the minutes:\n- From 9:40 to 10:00 is 20 minutes.\n- From 10:00 to 12:00 is 2 hours.\n\nNow, we add the two parts together:\n- 20 minutes (from 9:40 to 10:00) + 2 hours (from 10:00 to 12:00) = 2 hours and 20 minutes.\n\nSince 2 hours and 20 minutes is equivalent to 2 hours and 20 minutes, we can say that the trip takes 2 hours and 20 minutes.\n\nAnswer: 2:20"
+  },
+  {
+   "problem": "Ravi has 3 times as many stamps as Tina. Together they have 64. How many does Ravi have?",
+   "gold": 48,
+   "got": 48.0,
+   "tokens": 256,
+   "answer": "To solve this problem, we can set up a system of equations based on the information given. Let's define the variables first:\n\n- Let \\( R \\) be the number of stamps Ravi has.\n- Let \\( T \\) be the number of stamps Tina has.\n\nFrom the problem, we know two things:\n\n1. Ravi has 3 times as many stamps as Tina.\n2. Together, they have 64 stamps.\n\nWe can translate these statements into equations:\n\n1. \\( R = 3T \\)\n2. \\( R + T = 64 \\)\n\nWe can substitute the first equation into the second equation to solve for \\( T \\):\n\n\\[ 3T + T = 64 \\]\n\\[ 4T = 64 \\]\n\\[ T = \\frac{64}{4} \\]\n\\[ T = 16 \\]\n\nNow that we know Tina has 16 stamps, we can find out how many stamps Ravi has by substituting \\( T \\) back into the first equation:\n\n\\[ R = 3T \\]\n\\[ R = 3 \\times 16 \\]\n\\[ R = 48 \\]\n\nSo, Ravi has 48 stamps.\n\nAnswer: 48"
+  },
+  {
+   "problem": "A shirt costs Rs. 800. The price is cut by 25%, then Rs. 50 is added for delivery. What is the final price in rupees?",
+   "gold": 650,
+   "got": 650.0,
+   "tokens": 247,
+   "answer": "To determine the final price of the shirt after the price cut and delivery, we can follow these steps:\n\n1. **Calculate the price after the 25% cut:**\n   - The original price of the shirt is Rs. 800.\n   - The price is cut by 25%, which means the price is reduced by 25% of Rs. 800.\n   - The amount of the cut is \\( 800 \\times \\frac{25}{100} = 800 \\times 0.25 = 200 \\) rupees.\n   - Therefore, the price after the cut is \\( 800 - 200 = 600 \\) rupees.\n\n2. **Add the delivery cost:**\n   - The delivery cost is Rs. 50.\n   - The final price is the sum of the price after the cut and the delivery cost.\n   - Final price = \\( 600 + 50 = 650 \\) rupees.\n\nSo, the final price of the shirt is Rs. 650.\n\nAnswer: Rs. 650"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+[
+  {"id": 1, "text": "Nisha Verma is a data analyst with 4 years of experience. She works with SQL, Excel and Power BI every day.",
+   "expected": {"name": "Nisha Verma", "skills": ["SQL", "Excel", "Power BI"], "years_experience": 4}},
+  {"id": 2, "text": "I'm Tomas Berg. For six years I have built web shops with React and Node.js, and I recently started learning Rust.",
+   "expected": {"name": "Tomas Berg", "skills": ["React", "Node.js", "Rust"], "years_experience": 6}},
+  {"id": 3, "text": "Fresh graduate Imran Sheikh completed projects in Python and TensorFlow at college. He has not had a job yet.",
+   "expected": {"name": "Imran Sheikh", "skills": ["Python", "TensorFlow"], "years_experience": 0}},
+  {"id": 4, "text": "Lakshmi Narayan spent 3 years at Zentrix as a Java developer and then 5 years at Orbix, where she used Kotlin and Docker.",
+   "expected": {"name": "Lakshmi Narayan", "skills": ["Java", "Kotlin", "Docker"], "years_experience": 8}},
+  {"id": 5, "text": "With two and a half years in cloud support, Grace Muthoni knows AWS, Linux and Terraform. She is 31 and lives in Nairobi.",
+   "expected": {"name": "Grace Muthoni", "skills": ["AWS", "Linux", "Terraform"], "years_experience": 2.5}}
+]

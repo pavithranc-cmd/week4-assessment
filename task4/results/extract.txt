@@ -1,0 +1,28 @@
+
+Plain
+  Resume 1: invalid JSON; content: all correct
+    ```json { "name": "Nisha Verma", "skills": ["SQL", "Excel", "Power BI"], "years_experience": 4 } ```
+  Resume 2: invalid JSON; content: all correct
+    ```json { "name": "Tomas Berg", "skills": ["React", "Node.js", "Rust"], "years_experience": 6 } ```
+  Resume 3: invalid JSON; content: all correct
+    ```json { "name": "Imran Sheikh", "skills": ["Python", "TensorFlow"], "years_experience": 0 } ```
+  Resume 4: invalid JSON; content: all correct
+    ```json { "name": "Lakshmi Narayan", "skills": ["Java", "Kotlin", "Docker"], "years_experience": 8 } ```
+  Resume 5: invalid JSON; content: all correct
+    ```json { "name": "Grace Muthoni", "skills": ["AWS", "Linux", "Terraform"], "years_experience": 2.5 } ```
+
+JSON mode
+  Resume 1: valid; content: all correct
+    { "name": "Nisha Verma", "skills": ["SQL", "Excel", "Power BI"], "years_experience": 4 }
+  Resume 2: valid; content: all correct
+    { "name": "Tomas Berg", "skills": [ "React", "Node.js", "Rust" ], "years_experience": 6 }
+  Resume 3: valid; content: all correct
+    { "name": "Imran Sheikh", "skills": ["Python", "TensorFlow"], "years_experience": 0 }
+  Resume 4: valid; content: all correct
+    { "name": "Lakshmi Narayan", "skills": ["Java", "Kotlin", "Docker"], "years_experience": 8 }
+  Resume 5: valid; content: all correct
+    { "name": "Grace Muthoni", "skills": ["AWS", "Linux", "Terraform"], "years_experience": 2.5 }
+
+SUMMARY
+Plain: 5/5 invalid JSON, 0/5 wrong schema | unusable after removing the ``` fence: 0/5 | all fields correct: 5/5
+JSON mode: 0/5 invalid JSON, 0/5 wrong schema | unusable after removing the ``` fence: 0/5 | all fields correct: 5/5

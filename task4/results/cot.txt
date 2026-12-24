@@ -1,0 +1,9 @@
+without  'think step by step': 0/5 correct, 4 output tokens on average, 47.3 s for all 5
+with     'think step by step': 3/5 correct, 223 output tokens on average, 244.8 s for all 5
+
+Problem                                                        Correct  Without   With
+A taxi charges Rs. 50 plus Rs. 12 per km. What does an 18          266      180    216
+A box has 6 rows of 8 chocolates. 15 are eaten. How many a          33       54     33
+A train leaves at 9:40 and arrives at 12:15. How many minu         155       25     20
+Ravi has 3 times as many stamps as Tina. Together they hav          48      128     48
+A shirt costs Rs. 800. The price is cut by 25%, then Rs. 5         650      600    650

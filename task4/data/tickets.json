@@ -1,0 +1,17 @@
+[
+  {"id": 1, "text": "I was charged twice for December. Please refund one of the payments.", "category": "Billing", "priority": "Medium"},
+  {"id": 2, "text": "Can you send me last year's invoices as PDF files?", "category": "Billing", "priority": "Low"},
+  {"id": 3, "text": "You took Rs. 48,000 from our business account instead of Rs. 4,800, and we cannot pay our staff today.", "category": "Billing", "priority": "High"},
+  {"id": 4, "text": "The discount you promised me is missing from this month's bill.", "category": "Billing", "priority": "Medium"},
+  {"id": 5, "text": "Which payment methods do you accept?", "category": "Billing", "priority": "Low"},
+  {"id": 6, "text": "The internet has been completely down in our office since 8 am and forty people cannot work.", "category": "Technical", "priority": "High"},
+  {"id": 7, "text": "Video calls freeze for a few seconds every evening, but everything else works.", "category": "Technical", "priority": "Medium"},
+  {"id": 8, "text": "Does the new router support Wi-Fi 7?", "category": "Technical", "priority": "Low"},
+  {"id": 9, "text": "The app shows a blank page when I open my bill. The website still works.", "category": "Technical", "priority": "Medium"},
+  {"id": 10, "text": "The card machines in our shop have lost their connection and we cannot serve anyone.", "category": "Technical", "priority": "High"},
+  {"id": 11, "text": "Someone changed the password and email address on my profile. It was not me.", "category": "Account", "priority": "High"},
+  {"id": 12, "text": "How do I change the phone number on my profile?", "category": "Account", "priority": "Low"},
+  {"id": 13, "text": "The password reset email never arrives. I am still logged in on my phone, but not on my laptop.", "category": "Account", "priority": "Medium"},
+  {"id": 14, "text": "Please add my wife as a second user.", "category": "Account", "priority": "Low"},
+  {"id": 15, "text": "My profile has shown the wrong name since yesterday's update. Please correct it.", "category": "Account", "priority": "Medium"}
+]

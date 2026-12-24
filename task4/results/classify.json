@@ -1,0 +1,188 @@
+{
+ "v1": [
+  {
+   "id": 1,
+   "answer": "**Priority:** Low\n\n**Support Ticket Type:** Technical\n\n**Support Ticket Class:** Billing"
+  },
+  {
+   "id": 2,
+   "answer": "**Priority:** Low\n\n**Support Ticket Classification:** Technical\n\n**Support Ticket Priority:** Low"
+  },
+  {
+   "id": 3,
+   "answer": "**Priority:** Low\n\n**Support Ticket Classification:** Technical\n\n**Support Ticket Priority:** Low"
+  },
+  {
+   "id": 4,
+   "answer": "**Priority:** Low\n\n**Support Ticket Classification:** Billing\n\n**Support Ticket Priority:** Low"
+  },
+  {
+   "id": 5,
+   "answer": "**Priority:** Medium\n\n**Classified as:** Technical\n\n**Support Type:** Billing"
+  },
+  {
+   "id": 6,
+   "answer": "**Priority:** Low\n\n**Support Ticket Type:** Technical\n\n**Support Priority:** Medium"
+  },
+  {
+   "id": 7,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Support Ticket Priority:** Medium"
+  },
+  {
+   "id": 8,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Priority:** Low"
+  },
+  {
+   "id": 9,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Priority:** Low"
+  },
+  {
+   "id": 10,
+   "answer": "**Priority:** Low\n\n**Support Ticket Type:** Technical\n\n**Priority:** Medium"
+  },
+  {
+   "id": 11,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Priority:** Low"
+  },
+  {
+   "id": 12,
+   "answer": "**Priority:** Low\n\n**Support Ticket Type:** Technical\n\n**Priority:** Medium"
+  },
+  {
+   "id": 13,
+   "answer": "**Priority:** Low\n\n**Support Ticket Classification:** Technical\n\n**Priority:** Medium"
+  },
+  {
+   "id": 14,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Type:** Technical\n\n**Priority:** Low"
+  },
+  {
+   "id": 15,
+   "answer": "**Priority:** Medium\n\n**Support Ticket Classification:** Technical\n\n**Support Ticket Priority:** Medium"
+  }
+ ],
+ "v2": [
+  {
+   "id": 1,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 2,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 3,
+   "answer": "{\"category\": \"Account\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 4,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 5,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 6,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 7,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 8,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 9,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 10,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 11,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 12,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 13,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 14,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 15,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  }
+ ],
+ "v3": [
+  {
+   "id": 1,
+   "answer": "{\"category\": \"Billing\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 2,
+   "answer": "{\"category\": \"Billing\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 3,
+   "answer": "{\"category\": \"Account\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 4,
+   "answer": "{\"category\": \"Billing\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 5,
+   "answer": "{\"category\": \"Billing\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 6,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 7,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+  },
+  {
+   "id": 8,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 9,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 10,
+   "answer": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+  },
+  {
+   "id": 11,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}"
+  },
+  {
+   "id": 12,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}"
+  },
+  {
+   "id": 13,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}"
+  },
+  {
+   "id": 14,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}"
+  },
+  {
+   "id": 15,
+   "answer": "{\"category\": \"Account\", \"priority\": \"Low\"}"
+  }
+ ]
+}

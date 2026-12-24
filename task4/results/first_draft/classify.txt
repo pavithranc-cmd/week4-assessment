@@ -1,0 +1,20 @@
+v1: 1/15 (7%)   category only 6/15, priority only 3/15, no clear answer 10/15
+v2: 0/15 (0%)   category only 0/15, priority only 6/15, no clear answer 15/15
+v3: 6/15 (40%)   category only 14/15, priority only 7/15, no clear answer 0/15
+
+Ticket  Golden              v1                    v2                    v3                    (x = wrong, ? = no clear label)
+1       Billing/Medium      ?/Low x               ?/High x              Billing/High x        
+2       Billing/Low         Technical/Low x       ?/High x              Billing/High x        
+3       Billing/High        Technical/Low x       ?/High x              Account/High x        
+4       Billing/Medium      Billing/Low x         ?/High x              Billing/High x        
+5       Billing/Low         ?/Medium x            ?/Medium x            Billing/Medium x      
+6       Technical/High      Technical/? x         ?/High x              Technical/High        
+7       Technical/Medium    Technical/Medium      ?/Medium x            Technical/Medium      
+8       Technical/Low       Technical/? x         ?/High x              Technical/Medium x    
+9       Technical/Medium    Technical/? x         ?/Medium x            Technical/Medium      
+10      Technical/High      Technical/? x         ?/High x              Technical/High        
+11      Account/High        Technical/? x         ?/High x              Account/Low x         
+12      Account/Low         Technical/? x         ?/Medium x            Account/Low           
+13      Account/Medium      Technical/? x         ?/High x              Account/Low x         
+14      Account/Low         Technical/? x         ?/High x              Account/Low           
+15      Account/Medium      Technical/Medium x    ?/High x              Account/Low x         

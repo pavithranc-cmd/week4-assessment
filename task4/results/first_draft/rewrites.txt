@@ -1,0 +1,29 @@
+
+1. No facts, audience or length
+   Goal: names 5 working days and the original card, at most 3 sentences
+   [bad] FAIL, 130 tokens out
+      Prompt: 'Write something about refunds.'
+      Answer: "Refunds are a common and important aspect of the online shopping experience. They allow customers to return items they no longer wish to purchase, and they can be a valuable tool for businesses to manage their inventory and reduce waste.\n\nWhen a customer returns an item, the store or seller typically receives a refund. The refund amount is based on the original price of the item, and it is typically returned to the customer's account. However, there are some important considerations to keep in mind when handling refunds.\n\nFirstly, refunds should be processed quickly and efficiently. This means that the store or seller should have a system in place to handle returns quickly and accurately."
+   [good] FAIL, 66 tokens out
+      Prompt: 'Write a reply to a BrightNet customer who asks how refunds work. Use only these facts: refunds take 5 working days; the money goes back to the original card. Write exactly 2 polite sentences.'
+      Answer: "Dear BrightNet customer, I'm sorry to hear that you're experiencing issues with your refund process. We understand that refunds can take a few days, and we're here to help. Please feel free to reach out to our customer support team for further assistance. We're committed to ensuring that all customers receive the support they need."
+
+2. Does not say what 'fix' means
+   Goal: 3 labelled points, router number and both days kept, mood left out
+   [bad] FAIL, 48 tokens out
+      Prompt: 'Fix this: customer called 3pm router BN-20417 broken since tuesday, sent new one, arrives thursday, she was angry, said thanks at the end'
+      Answer: 'Customer called at 3 PM on Tuesday, the router BN-20417 was broken. The customer then sent a new one, which arrived on Thursday. The customer was very angry and thanked the service staff at the end.'
+   [good] FAIL, 43 tokens out
+      Prompt: "Rewrite this call note as 3 bullet points for a colleague: Problem, Action, Next step. Keep the router number and the days. Leave out the customer's mood.\n\nNote: customer called 3pm router BN-20417 broken since tuesday, sent new one, arrives thursday, she was angry, said thanks at the end"
+      Answer: '1. Problem: The router BN-20417 is broken.\n2. Action: The customer needs to replace the router.\n3. Next step: The customer will be replaced with a new router.'
+
+3. Vague question with no answer format
+   Goal: exactly 'Yes', so that a program can use it
+   [bad] FAIL, 130 tokens out
+      Prompt: 'Is this one bad? The internet has been down in our whole building since this morning.'
+      Answer: "I'm sorry to hear that the internet has been down in your building. It can be frustrating and disruptive, especially when it's not working properly. Here are a few steps you can take to try and resolve the issue:\n\n1. **Check the Network Connection**: Ensure that your computer or device is connected to the internet. You can do this by checking the network settings on your device or by using a network troubleshooting tool.\n\n2. **Restart the Network Adapter**: Sometimes, simply restarting the network adapter can resolve connectivity issues. You can usually do this by holding down the power button and waiting for the device to boot up.\n\n3. **Check for"
+   [good] PASS, 1 tokens out
+      Prompt: 'Does this ticket say that the customer has no internet at all? Answer with one word, Yes or No.\n\nTicket: The internet has been down in our whole building since this morning.'
+      Answer: 'Yes'
+
+Bad prompts: 0/3 reach the goal | Rewritten prompts: 1/3

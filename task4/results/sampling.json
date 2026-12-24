@@ -1,0 +1,57 @@
+[
+ {
+  "temperature": 0,
+  "top_p": 1.0,
+  "answers": [
+   "\"Crafted by Robots, Delivered with Precision: A Bakery for the Future\"",
+   "\"Crafted by Robots, Delivered with Precision: A Bakery for the Future\"",
+   "\"Crafted by Robots, Delivered with Precision: A Bakery for the Future\"",
+   "\"Crafted by Robots, Delivered with Precision: A Bakery for the Future\"",
+   "\"Crafted by Robots, Delivered with Precision: A Bakery for the Future\""
+  ]
+ },
+ {
+  "temperature": 0.7,
+  "top_p": 1.0,
+  "answers": [
+   "\"Unleash the magic of robots in the kitchen, transforming everyday baking into a delightful and automated experience.\"",
+   "\"Crafted with precision, powered by robotics—our bakery is a beacon of innovation and deliciousness for everyone.\"",
+   "\"Craftsman's delight: A robot bakery that brings your dreams to life.\"",
+   "\"Crafted with technology, your perfect baking experience awaits.\"",
+   "Introducing a new generation of culinary freedom: Our innovative bakery, powered by advanced robotics, offers an unparalleled culinary experience that's truly \"Robotically Robust.\""
+  ]
+ },
+ {
+  "temperature": 1.2,
+  "top_p": 1.0,
+  "answers": [
+   "Experience the finest convenience with RoboBakes, powered by AI and customizable: blending art and science anytime, anywhereCertifiable, thermally inert, and nourishing freshness in everything baked and steamed",
+   "Sure! Bake smarter, using robots made just for your delicioustoasts and cuisines.",
+   "\"🤖iless Creations by Wonderbots: Gourmet Explosions, Joyous Delights Everywhere!\"",
+   ",\"name\" is \"The Machines Remember\"; Call on LARGELY the kneading delight of common people.",
+   "Intelligent robots at your door - freedom of baking jlong slated责任编辑 | Patrick Parker | Adapted Self Jan 25 2021 Catherine Payton"
+  ]
+ },
+ {
+  "temperature": 1.0,
+  "top_p": 0.3,
+  "answers": [
+   "\"Crafted by the Robots, Roasted by the Oven: A Bakery for the Future\"",
+   "\"Crafted by Robots, Delivered with Precision: A Baking Experience for Every Flavor!\"",
+   "\"Crafted by technology, delivered by human touch - your favorite bakery, now with a new level of convenience and creativity.\"",
+   "\"Crafted by technology, delivered by precision - every bite is a masterpiece.\"",
+   "\"Crafted by technology, baked by nature, your daily treat.\""
+  ]
+ },
+ {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "answers": [
+   "\"Unleash the magic of robots in our bakery, transforming everyday treats into magical experiences.\"",
+   "In a world where robots oversee factories, culinary kitchens, and bakeries, imagine an innovative bakery where robots can adapt, innovate, and connect as one, giving rise to a unique, integrated experience.",
+   "\"🤖ilessly crafted by highly intelligent technology, every dish delivered with precision, care, and love. 🍀🎉.\"",
+   "\"Crafts with Robots: Your Personal Subway Line, Lively Slaughters!\"",
+   "Introducing Precision Bakery - Elevating the Experience with Robots and AI."
+  ]
+ }
+]

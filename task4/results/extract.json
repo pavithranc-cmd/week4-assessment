@@ -1,0 +1,66 @@
+{
+ "Plain": [
+  {
+   "id": 1,
+   "answer": "```json\n{\n  \"name\": \"Nisha Verma\",\n  \"skills\": [\"SQL\", \"Excel\", \"Power BI\"],\n  \"years_experience\": 4\n}\n```",
+   "status": "invalid JSON",
+   "wrong_fields": []
+  },
+  {
+   "id": 2,
+   "answer": "```json\n{\n  \"name\": \"Tomas Berg\",\n  \"skills\": [\"React\", \"Node.js\", \"Rust\"],\n  \"years_experience\": 6\n}\n```",
+   "status": "invalid JSON",
+   "wrong_fields": []
+  },
+  {
+   "id": 3,
+   "answer": "```json\n{\n  \"name\": \"Imran Sheikh\",\n  \"skills\": [\"Python\", \"TensorFlow\"],\n  \"years_experience\": 0\n}\n```",
+   "status": "invalid JSON",
+   "wrong_fields": []
+  },
+  {
+   "id": 4,
+   "answer": "```json\n{\n  \"name\": \"Lakshmi Narayan\",\n  \"skills\": [\"Java\", \"Kotlin\", \"Docker\"],\n  \"years_experience\": 8\n}\n```",
+   "status": "invalid JSON",
+   "wrong_fields": []
+  },
+  {
+   "id": 5,
+   "answer": "```json\n{\n  \"name\": \"Grace Muthoni\",\n  \"skills\": [\"AWS\", \"Linux\", \"Terraform\"],\n  \"years_experience\": 2.5\n}\n```",
+   "status": "invalid JSON",
+   "wrong_fields": []
+  }
+ ],
+ "JSON mode": [
+  {
+   "id": 1,
+   "answer": "{\n  \"name\": \"Nisha Verma\",\n  \"skills\": [\"SQL\", \"Excel\", \"Power BI\"],\n  \"years_experience\": 4\n}",
+   "status": "valid",
+   "wrong_fields": []
+  },
+  {
+   "id": 2,
+   "answer": "{\n  \"name\": \"Tomas Berg\",\n  \"skills\": [\n    \"React\",\n    \"Node.js\",\n    \"Rust\"\n  ],\n  \"years_experience\": 6\n}",
+   "status": "valid",
+   "wrong_fields": []
+  },
+  {
+   "id": 3,
+   "answer": "{\n  \"name\": \"Imran Sheikh\",\n  \"skills\": [\"Python\", \"TensorFlow\"],\n  \"years_experience\": 0\n}",
+   "status": "valid",
+   "wrong_fields": []
+  },
+  {
+   "id": 4,
+   "answer": "{\n  \"name\": \"Lakshmi Narayan\",\n  \"skills\": [\"Java\", \"Kotlin\", \"Docker\"],\n  \"years_experience\": 8\n}",
+   "status": "valid",
+   "wrong_fields": []
+  },
+  {
+   "id": 5,
+   "answer": "{\n  \"name\": \"Grace Muthoni\",\n  \"skills\": [\"AWS\", \"Linux\", \"Terraform\"],\n  \"years_experience\": 2.5\n}",
+   "status": "valid",
+   "wrong_fields": []
+  }
+ ]
+}
