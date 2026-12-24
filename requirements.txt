@@ -1,0 +1,6 @@
+numpy
+matplotlib
+tiktoken
+torch
+transformers
+pydantic>=2

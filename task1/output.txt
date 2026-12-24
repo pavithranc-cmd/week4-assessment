@@ -1,0 +1,28 @@
+1. TOKEN TABLE (tiktoken, o200k_base)
+Text              Words   Chars  Tokens  Words/token
+Sentence             10      68      11         0.91
+Paragraph            78     441      89         0.88
+Page                407    2224     459         0.89
+JSON                 38     383     141         0.27
+Tamil sentence        8      73      22         0.36
+
+2. MONTHLY COST: 1000 chats/day x 30 days, 1500 input + 400 output tokens per chat
+Monthly tokens: 45,000,000 input + 12,000,000 output
+Model                 In $/1M  Out $/1M   Per chat $  Per month $
+Claude Haiku 5.5         0.10      0.50      0.00035        10.50
+GPT-6 Luna               0.10      0.50      0.00035        10.50
+Claude Sonnet 5.6        2.00     10.00      0.00700       210.00
+GPT-6.2 Sol              2.00     10.00      0.00700       210.00
+Claude Opus 5.6          4.00     20.00      0.01400       420.00
+Gemini 4 Carbon          4.00     20.00      0.01400       420.00
+GPT-6.3 Astra            8.00     40.00      0.02800       840.00
+
+3. CONTEXT WINDOWS (text + 400 tokens kept free for the answer)
+Text                   Tokens   8k (8,192)  128k (128,000)
+Sentence                   11         fits            fits
+Paragraph                  89         fits            fits
+Page                      459         fits            fits
+JSON                      141         fits            fits
+Tamil sentence             22         fits            fits
+Manual (page x 30)     13,770     TOO LONG            fits
+Book (page x 400)     183,600     TOO LONG        TOO LONG
