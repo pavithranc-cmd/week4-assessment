@@ -68,7 +68,7 @@ All five texts fit easily, so two long ones were added to show where each limit 
 2. It costs about $10.50 a month for 1000 chats a day, and hard cases can be passed to Sonnet 5.6 or a person.
 3. GPT-6 Luna has the same price, so both should be tested on real tickets before the final choice.
 4. **Private on-premise tool: Llama 4 Scout.** It is the only family in the table with open weights, so company documents never leave the building.
-4. Meta says that Scout fits on one H100 GPU with int4 quantization, and its 10M-token window suits long documents. The cost is the hardware and the people who run it.
+5. Meta says that Scout fits on one H100 GPU with int4 quantization, and its 10M-token window suits long documents. The cost is the hardware and the people who run it.
 
 ## Sources
 
